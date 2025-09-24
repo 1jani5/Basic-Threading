@@ -32,8 +32,6 @@ namespace Basic_Threading
 
         private void button1_Click(object sender, EventArgs e)
         {
-            label1.Text = "-Before starting thread-";
-
             Thread threadA = new Thread(MyThreadClass.Thread1);
             Thread threadB = new Thread(MyThreadClass.Thread1);
 
