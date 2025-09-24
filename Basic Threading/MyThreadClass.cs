@@ -12,7 +12,7 @@ namespace Basic_Threading
     {
         public static void Thread1()
         {
-            for (int loopCount = 1; loopCount <= 5; loopCount++)
+            for (int loopCount = 0; loopCount <= 5; loopCount++)
             {
                 Thread thread = Thread.CurrentThread;
                 Console.WriteLine("Name of Thread: " + thread.Name + " = " + loopCount);
